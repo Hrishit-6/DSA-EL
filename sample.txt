@@ -1,0 +1,13 @@
+Artificial Intelligence (AI) is a broad field of computer science that focuses on building systems capable of performing tasks that typically require human intelligence. These tasks include learning, reasoning, problem solving, perception, and understanding natural language.
+
+Machine Learning is a subset of Artificial Intelligence. It enables computers to learn from data without being explicitly programmed. Common machine learning techniques include supervised learning, unsupervised learning, and reinforcement learning.
+
+Deep Learning is a specialized area of machine learning that uses neural networks with many layers. Deep neural networks are used in image recognition, speech recognition, and natural language processing.
+
+Natural Language Processing (NLP) is a field of artificial intelligence that focuses on enabling computers to understand, interpret, and generate human language. NLP techniques are widely used in chatbots, search engines, and virtual assistants.
+
+Information Retrieval deals with searching, indexing, and ranking documents from large collections of data. Search engines use information retrieval techniques to provide fast and relevant results.
+
+Modern search systems combine traditional indexing methods with semantic understanding using large language models. This hybrid approach improves both the speed and accuracy of knowledge retrieval.
+
+Applications of intelligent search systems include digital libraries, academic research tools, enterprise search platforms, customer support systems, and question-answering systems.
